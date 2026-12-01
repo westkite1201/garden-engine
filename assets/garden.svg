@@ -44,219 +44,220 @@
   }
   @keyframes actor-move-0 {
     0.00000% { transform: translate(209px, 65px); }
-    2.67380% { transform: translate(209px, 65px); }
-    3.20856% { transform: translate(209px, 77px); }
-    5.88235% { transform: translate(209px, 77px); }
-    6.41711% { transform: translate(209px, 65px); }
-    6.95187% { transform: translate(209px, 53px); }
-    7.48663% { transform: translate(209px, 41px); }
-    8.02139% { transform: translate(209px, 29px); }
-    8.55615% { transform: translate(221px, 29px); }
-    9.09091% { transform: translate(221px, 17px); }
-    11.76471% { transform: translate(221px, 17px); }
-    12.29947% { transform: translate(233px, 17px); }
-    12.83422% { transform: translate(245px, 17px); }
-    13.36898% { transform: translate(257px, 17px); }
-    13.90374% { transform: translate(257px, 29px); }
-    14.43850% { transform: translate(269px, 29px); }
-    14.97326% { transform: translate(269px, 41px); }
-    17.64706% { transform: translate(269px, 41px); }
-    18.18182% { transform: translate(269px, 53px); }
-    20.85561% { transform: translate(269px, 53px); }
-    21.39037% { transform: translate(281px, 53px); }
-    21.92513% { transform: translate(293px, 53px); }
-    22.45989% { transform: translate(305px, 53px); }
-    22.99465% { transform: translate(317px, 53px); }
-    23.52941% { transform: translate(317px, 65px); }
-    26.20321% { transform: translate(317px, 65px); }
-    26.73797% { transform: translate(317px, 77px); }
-    27.27273% { transform: translate(317px, 89px); }
-    29.94652% { transform: translate(317px, 89px); }
-    30.48128% { transform: translate(305px, 89px); }
-    33.15508% { transform: translate(305px, 89px); }
-    33.68984% { transform: translate(317px, 89px); }
-    34.22460% { transform: translate(329px, 89px); }
-    36.89840% { transform: translate(329px, 89px); }
-    37.43316% { transform: translate(329px, 77px); }
-    37.96791% { transform: translate(329px, 65px); }
-    38.50267% { transform: translate(329px, 53px); }
-    41.17647% { transform: translate(329px, 53px); }
-    41.71123% { transform: translate(329px, 41px); }
-    44.38503% { transform: translate(329px, 41px); }
-    44.91979% { transform: translate(329px, 29px); }
-    47.59358% { transform: translate(329px, 29px); }
-    48.12834% { transform: translate(317px, 29px); }
-    50.80214% { transform: translate(317px, 29px); }
-    51.33690% { transform: translate(317px, 17px); }
-    54.01070% { transform: translate(317px, 17px); }
-    54.54545% { transform: translate(329px, 17px); }
-    55.08021% { transform: translate(341px, 17px); }
-    55.61497% { transform: translate(353px, 17px); }
-    56.14973% { transform: translate(365px, 17px); }
-    56.68449% { transform: translate(365px, 29px); }
-    57.21925% { transform: translate(377px, 29px); }
-    57.75401% { transform: translate(377px, 41px); }
-    60.42781% { transform: translate(377px, 41px); }
-    60.96257% { transform: translate(389px, 41px); }
-    61.49733% { transform: translate(401px, 41px); }
-    62.03209% { transform: translate(413px, 41px); }
-    64.17112% { transform: translate(413px, 41px); }
-    64.70588% { transform: translate(413px, 53px); }
-    67.37968% { transform: translate(413px, 53px); }
-    67.91444% { transform: translate(425px, 53px); }
-    70.58824% { transform: translate(425px, 53px); }
-    71.12299% { transform: translate(437px, 53px); }
-    71.65775% { transform: translate(437px, 65px); }
-    73.79679% { transform: translate(437px, 65px); }
-    74.33155% { transform: translate(449px, 65px); }
-    76.47059% { transform: translate(449px, 65px); }
-    77.00535% { transform: translate(449px, 53px); }
-    79.14439% { transform: translate(449px, 53px); }
-    79.67914% { transform: translate(461px, 53px); }
-    80.21390% { transform: translate(473px, 53px); }
-    80.74866% { transform: translate(473px, 65px); }
-    82.88770% { transform: translate(473px, 65px); }
-    83.42246% { transform: translate(473px, 53px); }
-    83.95722% { transform: translate(485px, 53px); }
-    84.49198% { transform: translate(485px, 41px); }
-    86.63102% { transform: translate(485px, 41px); }
-    87.16578% { transform: translate(485px, 29px); }
-    87.70053% { transform: translate(497px, 29px); }
-    88.23529% { transform: translate(497px, 17px); }
-    90.90909% { transform: translate(497px, 17px); }
-    91.44385% { transform: translate(509px, 17px); }
-    91.97861% { transform: translate(521px, 17px); }
-    92.51337% { transform: translate(533px, 17px); }
-    93.04813% { transform: translate(545px, 17px); }
-    93.58289% { transform: translate(557px, 17px); }
-    94.11765% { transform: translate(569px, 17px); }
-    94.65241% { transform: translate(581px, 17px); }
-    95.18717% { transform: translate(593px, 17px); }
-    95.72193% { transform: translate(605px, 17px); }
-    96.25668% { transform: translate(605px, 29px); }
-    96.79144% { transform: translate(617px, 29px); }
-    97.32620% { transform: translate(617px, 41px); }
-    100.00000% { transform: translate(617px, 41px); }
+    2.65957% { transform: translate(209px, 65px); }
+    3.19149% { transform: translate(209px, 77px); }
+    5.85106% { transform: translate(209px, 77px); }
+    6.38298% { transform: translate(209px, 65px); }
+    6.91489% { transform: translate(209px, 53px); }
+    7.44681% { transform: translate(209px, 41px); }
+    7.97872% { transform: translate(209px, 29px); }
+    8.51064% { transform: translate(221px, 29px); }
+    9.04255% { transform: translate(221px, 17px); }
+    11.70213% { transform: translate(221px, 17px); }
+    12.23404% { transform: translate(233px, 17px); }
+    12.76596% { transform: translate(245px, 17px); }
+    13.29787% { transform: translate(257px, 17px); }
+    13.82979% { transform: translate(257px, 29px); }
+    14.36170% { transform: translate(269px, 29px); }
+    14.89362% { transform: translate(269px, 41px); }
+    17.55319% { transform: translate(269px, 41px); }
+    18.08511% { transform: translate(269px, 53px); }
+    20.74468% { transform: translate(269px, 53px); }
+    21.27660% { transform: translate(281px, 53px); }
+    21.80851% { transform: translate(293px, 53px); }
+    22.34043% { transform: translate(305px, 53px); }
+    22.87234% { transform: translate(317px, 53px); }
+    23.40426% { transform: translate(317px, 65px); }
+    26.06383% { transform: translate(317px, 65px); }
+    26.59574% { transform: translate(317px, 77px); }
+    27.12766% { transform: translate(317px, 89px); }
+    29.78723% { transform: translate(317px, 89px); }
+    30.31915% { transform: translate(305px, 89px); }
+    32.97872% { transform: translate(305px, 89px); }
+    33.51064% { transform: translate(317px, 89px); }
+    34.04255% { transform: translate(329px, 89px); }
+    36.70213% { transform: translate(329px, 89px); }
+    37.23404% { transform: translate(329px, 77px); }
+    37.76596% { transform: translate(329px, 65px); }
+    38.29787% { transform: translate(329px, 53px); }
+    40.95745% { transform: translate(329px, 53px); }
+    41.48936% { transform: translate(329px, 41px); }
+    44.14894% { transform: translate(329px, 41px); }
+    44.68085% { transform: translate(329px, 29px); }
+    47.34043% { transform: translate(329px, 29px); }
+    47.87234% { transform: translate(317px, 29px); }
+    50.53191% { transform: translate(317px, 29px); }
+    51.06383% { transform: translate(317px, 17px); }
+    53.72340% { transform: translate(317px, 17px); }
+    54.25532% { transform: translate(317px, 29px); }
+    54.78723% { transform: translate(317px, 41px); }
+    55.31915% { transform: translate(329px, 41px); }
+    55.85106% { transform: translate(329px, 53px); }
+    56.38298% { transform: translate(341px, 53px); }
+    56.91489% { transform: translate(341px, 65px); }
+    59.57447% { transform: translate(341px, 65px); }
+    60.10638% { transform: translate(341px, 77px); }
+    62.23404% { transform: translate(341px, 77px); }
+    62.76596% { transform: translate(341px, 89px); }
+    65.42553% { transform: translate(341px, 89px); }
+    65.95745% { transform: translate(353px, 89px); }
+    66.48936% { transform: translate(365px, 89px); }
+    67.02128% { transform: translate(377px, 89px); }
+    67.55319% { transform: translate(389px, 89px); }
+    68.08511% { transform: translate(389px, 77px); }
+    70.74468% { transform: translate(389px, 77px); }
+    71.27660% { transform: translate(401px, 77px); }
+    71.80851% { transform: translate(413px, 77px); }
+    73.93617% { transform: translate(413px, 77px); }
+    74.46809% { transform: translate(413px, 65px); }
+    75.00000% { transform: translate(425px, 65px); }
+    75.53191% { transform: translate(425px, 53px); }
+    78.19149% { transform: translate(425px, 53px); }
+    78.72340% { transform: translate(437px, 53px); }
+    79.25532% { transform: translate(449px, 53px); }
+    81.38298% { transform: translate(449px, 53px); }
+    81.91489% { transform: translate(461px, 53px); }
+    82.44681% { transform: translate(473px, 53px); }
+    82.97872% { transform: translate(473px, 65px); }
+    85.10638% { transform: translate(473px, 65px); }
+    85.63830% { transform: translate(485px, 65px); }
+    86.17021% { transform: translate(497px, 65px); }
+    86.70213% { transform: translate(509px, 65px); }
+    87.23404% { transform: translate(521px, 65px); }
+    89.89362% { transform: translate(521px, 65px); }
+    90.42553% { transform: translate(533px, 65px); }
+    90.95745% { transform: translate(545px, 65px); }
+    91.48936% { transform: translate(557px, 65px); }
+    92.02128% { transform: translate(569px, 65px); }
+    92.55319% { transform: translate(581px, 65px); }
+    93.08511% { transform: translate(593px, 65px); }
+    93.61702% { transform: translate(593px, 53px); }
+    95.74468% { transform: translate(593px, 53px); }
+    96.27660% { transform: translate(605px, 53px); }
+    96.80851% { transform: translate(605px, 65px); }
+    97.34043% { transform: translate(617px, 65px); }
+    97.87234% { transform: translate(617px, 77px); }
+    100.00000% { transform: translate(617px, 77px); }
   }
   @keyframes actor-fade-0 {
     0% { opacity: 0; }
     0.00% { opacity: 0; }
-    0.41% { opacity: 1; }
-    97.80% { opacity: 1; }
-    98.22% { opacity: 0; }
+    0.40% { opacity: 1; }
+    97.88% { opacity: 1; }
+    98.27% { opacity: 0; }
     100% { opacity: 0; }
   }
   @keyframes actor-facing-0 {
     0% { transform: scaleX(1); }
-    29.94652% { transform: scaleX(-1); }
-    33.15508% { transform: scaleX(1); }
-    47.59358% { transform: scaleX(-1); }
-    54.01070% { transform: scaleX(1); }
+    29.78723% { transform: scaleX(-1); }
+    32.97872% { transform: scaleX(1); }
+    47.34043% { transform: scaleX(-1); }
+    54.78723% { transform: scaleX(1); }
     100% { transform: scaleX(1); }
   }
   @keyframes actor-move-1 {
-    0.00000% { transform: translate(377px, 29px); }
-    2.76243% { transform: translate(377px, 29px); }
-    3.31492% { transform: translate(365px, 29px); }
-    6.07735% { transform: translate(365px, 29px); }
-    6.62983% { transform: translate(353px, 29px); }
-    9.39227% { transform: translate(353px, 29px); }
-    9.94475% { transform: translate(353px, 17px); }
-    12.70718% { transform: translate(353px, 17px); }
-    13.25967% { transform: translate(365px, 17px); }
-    16.02210% { transform: translate(365px, 17px); }
-    16.57459% { transform: translate(365px, 29px); }
-    17.12707% { transform: translate(365px, 41px); }
-    19.88950% { transform: translate(365px, 41px); }
-    20.44199% { transform: translate(365px, 53px); }
-    23.20442% { transform: translate(365px, 53px); }
-    23.75691% { transform: translate(365px, 65px); }
-    26.51934% { transform: translate(365px, 65px); }
-    27.07182% { transform: translate(353px, 65px); }
-    27.62431% { transform: translate(341px, 65px); }
-    30.38674% { transform: translate(341px, 65px); }
-    30.93923% { transform: translate(341px, 77px); }
-    33.14917% { transform: translate(341px, 77px); }
-    33.70166% { transform: translate(341px, 89px); }
-    36.46409% { transform: translate(341px, 89px); }
-    37.01657% { transform: translate(353px, 89px); }
-    39.77901% { transform: translate(353px, 89px); }
-    40.33149% { transform: translate(365px, 89px); }
-    43.09392% { transform: translate(365px, 89px); }
-    43.64641% { transform: translate(377px, 89px); }
-    44.19890% { transform: translate(377px, 77px); }
-    46.96133% { transform: translate(377px, 77px); }
-    47.51381% { transform: translate(389px, 77px); }
-    50.27624% { transform: translate(389px, 77px); }
-    50.82873% { transform: translate(389px, 65px); }
-    51.38122% { transform: translate(389px, 53px); }
-    53.59116% { transform: translate(389px, 53px); }
-    54.14365% { transform: translate(377px, 53px); }
-    56.35359% { transform: translate(377px, 53px); }
-    56.90608% { transform: translate(377px, 41px); }
-    57.45856% { transform: translate(389px, 41px); }
-    58.01105% { transform: translate(389px, 29px); }
-    60.22099% { transform: translate(389px, 29px); }
-    60.77348% { transform: translate(401px, 29px); }
-    62.98343% { transform: translate(401px, 29px); }
-    63.53591% { transform: translate(413px, 29px); }
-    64.08840% { transform: translate(413px, 17px); }
-    66.85083% { transform: translate(413px, 17px); }
-    67.40331% { transform: translate(413px, 29px); }
-    67.95580% { transform: translate(413px, 41px); }
-    68.50829% { transform: translate(413px, 53px); }
-    69.06077% { transform: translate(413px, 65px); }
-    71.82320% { transform: translate(413px, 65px); }
-    72.37569% { transform: translate(401px, 65px); }
-    74.58564% { transform: translate(401px, 65px); }
-    75.13812% { transform: translate(401px, 77px); }
-    75.69061% { transform: translate(401px, 89px); }
-    77.90055% { transform: translate(401px, 89px); }
-    78.45304% { transform: translate(413px, 89px); }
-    79.00552% { transform: translate(413px, 77px); }
-    81.21547% { transform: translate(413px, 77px); }
-    81.76796% { transform: translate(425px, 77px); }
-    82.32044% { transform: translate(437px, 77px); }
-    82.87293% { transform: translate(437px, 89px); }
-    85.08287% { transform: translate(437px, 89px); }
-    85.63536% { transform: translate(449px, 89px); }
-    86.18785% { transform: translate(461px, 89px); }
-    86.74033% { transform: translate(473px, 89px); }
-    87.29282% { transform: translate(485px, 89px); }
-    87.84530% { transform: translate(497px, 89px); }
-    88.39779% { transform: translate(509px, 89px); }
-    88.95028% { transform: translate(509px, 77px); }
-    89.50276% { transform: translate(521px, 77px); }
-    90.05525% { transform: translate(521px, 65px); }
-    92.81768% { transform: translate(521px, 65px); }
-    93.37017% { transform: translate(533px, 65px); }
-    93.92265% { transform: translate(545px, 65px); }
-    94.47514% { transform: translate(557px, 65px); }
-    95.02762% { transform: translate(569px, 65px); }
-    95.58011% { transform: translate(581px, 65px); }
-    96.13260% { transform: translate(593px, 65px); }
-    96.68508% { transform: translate(605px, 65px); }
-    97.23757% { transform: translate(617px, 65px); }
-    97.79006% { transform: translate(617px, 77px); }
-    100.00000% { transform: translate(617px, 77px); }
+    0.00000% { transform: translate(377px, 41px); }
+    2.60417% { transform: translate(377px, 41px); }
+    3.12500% { transform: translate(365px, 41px); }
+    5.72917% { transform: translate(365px, 41px); }
+    6.25000% { transform: translate(365px, 29px); }
+    8.85417% { transform: translate(365px, 29px); }
+    9.37500% { transform: translate(353px, 29px); }
+    11.97917% { transform: translate(353px, 29px); }
+    12.50000% { transform: translate(353px, 17px); }
+    15.10417% { transform: translate(353px, 17px); }
+    15.62500% { transform: translate(365px, 17px); }
+    18.22917% { transform: translate(365px, 17px); }
+    18.75000% { transform: translate(377px, 17px); }
+    19.27083% { transform: translate(377px, 29px); }
+    21.87500% { transform: translate(377px, 29px); }
+    22.39583% { transform: translate(389px, 29px); }
+    24.47917% { transform: translate(389px, 29px); }
+    25.00000% { transform: translate(401px, 29px); }
+    27.08333% { transform: translate(401px, 29px); }
+    27.60417% { transform: translate(413px, 29px); }
+    28.12500% { transform: translate(413px, 17px); }
+    30.72917% { transform: translate(413px, 17px); }
+    31.25000% { transform: translate(413px, 29px); }
+    31.77083% { transform: translate(413px, 41px); }
+    33.85417% { transform: translate(413px, 41px); }
+    34.37500% { transform: translate(413px, 53px); }
+    36.97917% { transform: translate(413px, 53px); }
+    37.50000% { transform: translate(413px, 65px); }
+    40.10417% { transform: translate(413px, 65px); }
+    40.62500% { transform: translate(401px, 65px); }
+    42.70833% { transform: translate(401px, 65px); }
+    43.22917% { transform: translate(389px, 65px); }
+    43.75000% { transform: translate(389px, 53px); }
+    45.83333% { transform: translate(389px, 53px); }
+    46.35417% { transform: translate(377px, 53px); }
+    48.43750% { transform: translate(377px, 53px); }
+    48.95833% { transform: translate(365px, 53px); }
+    51.56250% { transform: translate(365px, 53px); }
+    52.08333% { transform: translate(365px, 65px); }
+    54.68750% { transform: translate(365px, 65px); }
+    55.20833% { transform: translate(365px, 77px); }
+    55.72917% { transform: translate(365px, 89px); }
+    58.33333% { transform: translate(365px, 89px); }
+    58.85417% { transform: translate(353px, 89px); }
+    61.45833% { transform: translate(353px, 89px); }
+    61.97917% { transform: translate(365px, 89px); }
+    62.50000% { transform: translate(377px, 89px); }
+    63.02083% { transform: translate(377px, 77px); }
+    65.62500% { transform: translate(377px, 77px); }
+    66.14583% { transform: translate(389px, 77px); }
+    66.66667% { transform: translate(401px, 77px); }
+    67.18750% { transform: translate(401px, 89px); }
+    69.27083% { transform: translate(401px, 89px); }
+    69.79167% { transform: translate(413px, 89px); }
+    70.31250% { transform: translate(425px, 89px); }
+    70.83333% { transform: translate(437px, 89px); }
+    72.91667% { transform: translate(437px, 89px); }
+    73.43750% { transform: translate(437px, 77px); }
+    73.95833% { transform: translate(437px, 65px); }
+    76.04167% { transform: translate(437px, 65px); }
+    76.56250% { transform: translate(449px, 65px); }
+    78.64583% { transform: translate(449px, 65px); }
+    79.16667% { transform: translate(461px, 65px); }
+    79.68750% { transform: translate(473px, 65px); }
+    80.20833% { transform: translate(473px, 53px); }
+    80.72917% { transform: translate(485px, 53px); }
+    81.25000% { transform: translate(485px, 41px); }
+    83.33333% { transform: translate(485px, 41px); }
+    83.85417% { transform: translate(485px, 29px); }
+    84.37500% { transform: translate(497px, 29px); }
+    84.89583% { transform: translate(497px, 17px); }
+    87.50000% { transform: translate(497px, 17px); }
+    88.02083% { transform: translate(509px, 17px); }
+    88.54167% { transform: translate(521px, 17px); }
+    89.06250% { transform: translate(533px, 17px); }
+    89.58333% { transform: translate(545px, 17px); }
+    90.10417% { transform: translate(557px, 17px); }
+    90.62500% { transform: translate(569px, 17px); }
+    91.14583% { transform: translate(581px, 17px); }
+    91.66667% { transform: translate(593px, 17px); }
+    92.18750% { transform: translate(605px, 17px); }
+    92.70833% { transform: translate(605px, 29px); }
+    93.22917% { transform: translate(617px, 29px); }
+    93.75000% { transform: translate(617px, 41px); }
+    96.35417% { transform: translate(617px, 41px); }
+    96.87500% { transform: translate(629px, 41px); }
+    97.39583% { transform: translate(641px, 41px); }
+    100.00000% { transform: translate(641px, 41px); }
   }
   @keyframes actor-fade-1 {
     0% { opacity: 0; }
-    0.96% { opacity: 0; }
-    1.37% { opacity: 1; }
-    98.22% { opacity: 1; }
-    98.63% { opacity: 0; }
+    0.93% { opacity: 0; }
+    1.33% { opacity: 1; }
+    98.27% { opacity: 1; }
+    98.67% { opacity: 0; }
     100% { opacity: 0; }
   }
   @keyframes actor-facing-1 {
     0% { transform: scaleX(-1); }
-    12.70718% { transform: scaleX(1); }
-    26.51934% { transform: scaleX(-1); }
-    36.46409% { transform: scaleX(1); }
-    53.59116% { transform: scaleX(-1); }
-    56.90608% { transform: scaleX(1); }
-    71.82320% { transform: scaleX(-1); }
-    77.90055% { transform: scaleX(1); }
+    15.10417% { transform: scaleX(1); }
+    40.10417% { transform: scaleX(-1); }
+    61.45833% { transform: scaleX(1); }
     100% { transform: scaleX(1); }
   }
   @keyframes watering-sparkle {
@@ -639,219 +640,228 @@
     <rect x="624" y="84" width="10" height="10" rx="2" fill="#2a1f14"/>
     <rect x="636" y="12" width="10" height="10" rx="2" fill="#2a1f14"/>
     <rect x="636" y="24" width="10" height="10" rx="2" fill="#2a1f14"/>
+    <rect x="636" y="36" width="10" height="10" rx="2" fill="#2a1f14"/>
   </g>
   <g id="growth-layer">
-    <g class="growth-cell" data-cell="16,4" style="transform-origin:209px 65px; animation: bloom-pop 0.4s ease 69.13s;">
+    <g class="growth-cell" data-cell="16,4" style="transform-origin:209px 65px; animation: bloom-pop 0.4s ease 71.58s;">
     <rect x="204" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 2.25s forwards;"/>
     <g style="opacity:0; transform-origin:209px 65px; animation: plant-appear 0.5s ease 3.51s forwards;"><g data-plant="blossom"><g transform="translate(204 60)" shape-rendering="crispEdges"><path fill="#a054ad" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#f0abfc" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe0ff" d="M4 1h1v1h-1z"/><path fill="#fbbf24" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
     <g style="opacity:0; transform-origin:209px 65px; animation: plant-appear 0.4s ease 3.81s forwards;"><g><rect x="211" y="61" width="1" height="1" fill="#1c1917"/><rect x="210" y="62" width="1" height="1" fill="#dc2626"/><rect x="211" y="62" width="1" height="1" fill="#1c1917"/><rect x="212" y="62" width="1" height="1" fill="#dc2626"/><rect x="210" y="63" width="1" height="1" fill="#dc2626"/><rect x="211" y="63" width="1" height="1" fill="#1c1917"/><rect x="212" y="63" width="1" height="1" fill="#dc2626"/><rect x="211" y="64" width="1" height="1" fill="#1c1917"/><rect x="212" y="61" width="1" height="1" fill="#ffffff"/></g></g>
     </g>
-    <g class="growth-cell" data-cell="30,1" style="transform-origin:377px 29px; animation: bloom-pop 0.4s ease 68.73s;">
-    <rect x="372" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 2.95s forwards;"/>
-    <g style="opacity:0; transform-origin:377px 29px; animation: plant-appear 0.5s ease 4.21s forwards;"><g data-plant="bud"><g transform="translate(372 24)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#7960ad" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#eee5ff" d="M4 1h1v1h-1z"/><path fill="#c4b5fd" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="30,2" style="transform-origin:377px 41px; animation: bloom-pop 0.4s ease 71.10s;">
+    <rect x="372" y="36" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 2.95s forwards;"/>
+    <g style="opacity:0; transform-origin:377px 41px; animation: plant-appear 0.5s ease 4.21s forwards;"><g data-plant="bud"><g transform="translate(372 36)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ad427b" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe2f0" d="M4 1h1v1h-1z"/><path fill="#f9a8d4" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="16,5" style="transform-origin:209px 77px; animation: bloom-pop 0.4s ease 69.21s;">
+    <g class="growth-cell" data-cell="16,5" style="transform-origin:209px 77px; animation: bloom-pop 0.4s ease 71.66s;">
     <rect x="204" y="72" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 4.35s forwards;"/>
     <g style="opacity:0; transform-origin:209px 77px; animation: plant-appear 0.5s ease 5.61s forwards;"><g data-plant="blossom"><g transform="translate(204 72)" shape-rendering="crispEdges"><path fill="#b45255" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#fca5a5" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fcd34d" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="29,1" style="transform-origin:365px 29px; animation: bloom-pop 0.4s ease 68.65s;">
-    <rect x="360" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 5.05s forwards;"/>
-    <g style="opacity:0; transform-origin:365px 29px; animation: plant-appear 0.5s ease 6.31s forwards;"><g data-plant="bud"><g transform="translate(360 24)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#b45255" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fca5a5" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="29,2" style="transform-origin:365px 41px; animation: bloom-pop 0.4s ease 71.02s;">
+    <rect x="360" y="36" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 5.05s forwards;"/>
+    <g style="opacity:0; transform-origin:365px 41px; animation: plant-appear 0.5s ease 6.31s forwards;"><g data-plant="blossom"><g transform="translate(360 36)" shape-rendering="crispEdges"><path fill="#ad427b" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#f9a8d4" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe2f0" d="M4 1h1v1h-1z"/><path fill="#fbbf24" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="28,1" style="transform-origin:353px 29px; animation: bloom-pop 0.4s ease 68.57s;">
-    <rect x="348" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 7.15s forwards;"/>
-    <g style="opacity:0; transform-origin:353px 29px; animation: plant-appear 0.5s ease 8.41s forwards;"><g data-plant="bud"><g transform="translate(348 24)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#7960ad" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#eee5ff" d="M4 1h1v1h-1z"/><path fill="#c4b5fd" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="29,1" style="transform-origin:365px 29px; animation: bloom-pop 0.4s ease 71.10s;">
+    <rect x="360" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 7.15s forwards;"/>
+    <g style="opacity:0; transform-origin:365px 29px; animation: plant-appear 0.5s ease 8.41s forwards;"><g data-plant="bud"><g transform="translate(360 24)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#b45255" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fca5a5" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="17,0" style="transform-origin:221px 17px; animation: bloom-pop 0.4s ease 69.21s;">
+    <g class="growth-cell" data-cell="17,0" style="transform-origin:221px 17px; animation: bloom-pop 0.4s ease 71.66s;">
     <rect x="216" y="12" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 8.20s forwards;"/>
     <g style="opacity:0; transform-origin:221px 17px; animation: plant-appear 0.5s ease 9.46s forwards;"><g data-plant="oak"><g transform="translate(216 12)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM1 3h1v1h-1zM7 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM5 5h1v1h-1zM2 8h1v1h-1zM6 8h1v1h-1z"/><path fill="#4e9a58" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h1v1h-1zM4 2h2v1h-2zM2 3h3v1h-3zM3 4h2v1h-2z"/><path fill="#a8d98a" d="M4 1h1v1h-1zM3 2h1v1h-1z"/><path fill="#245538" d="M6 2h1v1h-1zM5 3h2v1h-2zM5 4h1v1h-1z"/><path fill="#78502e" d="M4 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM3 7h1v1h-1zM5 7h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1z"/><path fill="#d39c62" d="M4 6h1v1h-1zM4 7h1v1h-1zM4 8h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="28,0" style="transform-origin:353px 17px; animation: bloom-pop 0.4s ease 68.65s;">
-    <rect x="348" y="12" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 9.25s forwards;"/>
-    <g style="opacity:0; transform-origin:353px 17px; animation: plant-appear 0.5s ease 10.51s forwards;"><g data-plant="bud"><g transform="translate(348 12)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#4e75a8" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#e1f0ff" d="M4 1h1v1h-1z"/><path fill="#93c5fd" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="28,1" style="transform-origin:353px 29px; animation: bloom-pop 0.4s ease 71.02s;">
+    <rect x="348" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 9.25s forwards;"/>
+    <g style="opacity:0; transform-origin:353px 29px; animation: plant-appear 0.5s ease 10.51s forwards;"><g data-plant="bud"><g transform="translate(348 24)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#7960ad" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#eee5ff" d="M4 1h1v1h-1z"/><path fill="#c4b5fd" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="29,0" style="transform-origin:365px 17px; animation: bloom-pop 0.4s ease 68.73s;">
-    <rect x="360" y="12" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 11.35s forwards;"/>
-    <g style="opacity:0; transform-origin:365px 17px; animation: plant-appear 0.5s ease 12.61s forwards;"><g data-plant="bud"><g transform="translate(360 12)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ac723d" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe7c5" d="M4 1h1v1h-1z"/><path fill="#fdba74" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="28,0" style="transform-origin:353px 17px; animation: bloom-pop 0.4s ease 71.10s;">
+    <rect x="348" y="12" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 11.35s forwards;"/>
+    <g style="opacity:0; transform-origin:353px 17px; animation: plant-appear 0.5s ease 12.61s forwards;"><g data-plant="bud"><g transform="translate(348 12)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#4e75a8" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#e1f0ff" d="M4 1h1v1h-1z"/><path fill="#93c5fd" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="21,2" style="transform-origin:269px 41px; animation: bloom-pop 0.4s ease 68.73s;">
+    <g class="growth-cell" data-cell="21,2" style="transform-origin:269px 41px; animation: bloom-pop 0.4s ease 71.18s;">
     <rect x="264" y="36" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 12.05s forwards;"/>
     <g style="opacity:0; transform-origin:269px 41px; animation: plant-appear 0.5s ease 13.31s forwards;"><g data-plant="pine"><g transform="translate(264 36)" shape-rendering="crispEdges"><path fill="#a8d98a" d="M4 0h1v1h-1zM4 2h1v1h-1z"/><path fill="#15351f" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1zM3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM1 5h1v1h-1zM7 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM3 8h3v1h-3z"/><path fill="#4e9a58" d="M4 1h1v1h-1zM3 2h1v1h-1zM4 3h1v1h-1zM3 4h2v1h-2zM2 5h3v1h-3z"/><path fill="#245538" d="M5 2h1v1h-1zM5 4h1v1h-1zM5 5h2v1h-2z"/><path fill="#78502e" d="M4 6h1v1h-1zM3 7h1v1h-1zM5 7h1v1h-1z"/><path fill="#d39c62" d="M4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="29,2" style="transform-origin:365px 41px; animation: bloom-pop 0.4s ease 68.57s;">
-    <rect x="360" y="36" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 13.80s forwards;"/>
-    <g style="opacity:0; transform-origin:365px 41px; animation: plant-appear 0.5s ease 15.06s forwards;"><g data-plant="blossom"><g transform="translate(360 36)" shape-rendering="crispEdges"><path fill="#ad427b" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#f9a8d4" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe2f0" d="M4 1h1v1h-1z"/><path fill="#fbbf24" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="29,0" style="transform-origin:365px 17px; animation: bloom-pop 0.4s ease 71.18s;">
+    <rect x="360" y="12" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 13.45s forwards;"/>
+    <g style="opacity:0; transform-origin:365px 17px; animation: plant-appear 0.5s ease 14.71s forwards;"><g data-plant="bud"><g transform="translate(360 12)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ac723d" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe7c5" d="M4 1h1v1h-1z"/><path fill="#fdba74" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="21,3" style="transform-origin:269px 53px; animation: bloom-pop 0.4s ease 68.65s;">
+    <g class="growth-cell" data-cell="21,3" style="transform-origin:269px 53px; animation: bloom-pop 0.4s ease 71.10s;">
     <rect x="264" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 14.15s forwards;"/>
     <g style="opacity:0; transform-origin:269px 53px; animation: plant-appear 0.5s ease 15.41s forwards;"><g data-plant="blossom"><g transform="translate(264 48)" shape-rendering="crispEdges"><path fill="#7960ad" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#c4b5fd" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#eee5ff" d="M4 1h1v1h-1z"/><path fill="#fde68a" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="29,3" style="transform-origin:365px 53px; animation: bloom-pop 0.4s ease 68.49s;">
-    <rect x="360" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 15.90s forwards;"/>
-    <g style="opacity:0; transform-origin:365px 53px; animation: plant-appear 0.5s ease 17.16s forwards;"><g data-plant="bud"><g transform="translate(360 48)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#4e75a8" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#e1f0ff" d="M4 1h1v1h-1z"/><path fill="#93c5fd" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="30,1" style="transform-origin:377px 29px; animation: bloom-pop 0.4s ease 71.18s;">
+    <rect x="372" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 15.90s forwards;"/>
+    <g style="opacity:0; transform-origin:377px 29px; animation: plant-appear 0.5s ease 17.16s forwards;"><g data-plant="bud"><g transform="translate(372 24)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#7960ad" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#eee5ff" d="M4 1h1v1h-1z"/><path fill="#c4b5fd" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="25,4" style="transform-origin:317px 65px; animation: bloom-pop 0.4s ease 68.41s;">
+    <g class="growth-cell" data-cell="25,4" style="transform-origin:317px 65px; animation: bloom-pop 0.4s ease 70.86s;">
     <rect x="312" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 17.65s forwards;"/>
     <g style="opacity:0; transform-origin:317px 65px; animation: plant-appear 0.5s ease 18.91s forwards;"><g data-plant="blossom"><g transform="translate(312 60)" shape-rendering="crispEdges"><path fill="#a054ad" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#f0abfc" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe0ff" d="M4 1h1v1h-1z"/><path fill="#fbbf24" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="29,4" style="transform-origin:365px 65px; animation: bloom-pop 0.4s ease 68.57s;">
-    <rect x="360" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 18.00s forwards;"/>
-    <g style="opacity:0; transform-origin:365px 65px; animation: plant-appear 0.5s ease 19.26s forwards;"><g data-plant="bud"><g transform="translate(360 60)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#b45255" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fca5a5" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
-    <g style="opacity:0; transform-origin:365px 65px; animation: plant-appear 0.4s ease 19.56s forwards;"><g><rect x="367" y="61" width="1" height="1" fill="#1c1917"/><rect x="366" y="62" width="1" height="1" fill="#dc2626"/><rect x="367" y="62" width="1" height="1" fill="#1c1917"/><rect x="368" y="62" width="1" height="1" fill="#dc2626"/><rect x="366" y="63" width="1" height="1" fill="#dc2626"/><rect x="367" y="63" width="1" height="1" fill="#1c1917"/><rect x="368" y="63" width="1" height="1" fill="#dc2626"/><rect x="367" y="64" width="1" height="1" fill="#1c1917"/><rect x="368" y="61" width="1" height="1" fill="#ffffff"/></g></g>
+    <g class="growth-cell" data-cell="31,1" style="transform-origin:389px 29px; animation: bloom-pop 0.4s ease 71.26s;">
+    <rect x="384" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 17.65s forwards;"/>
+    <g style="opacity:0; transform-origin:389px 29px; animation: plant-appear 0.5s ease 18.91s forwards;"><g data-plant="leaf"><g transform="translate(384 24)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="25,6" style="transform-origin:317px 89px; animation: bloom-pop 0.4s ease 68.57s;">
+    <g class="growth-cell" data-cell="32,1" style="transform-origin:401px 29px; animation: bloom-pop 0.4s ease 71.34s;">
+    <rect x="396" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 19.40s forwards;"/>
+    <g style="opacity:0; transform-origin:401px 29px; animation: plant-appear 0.5s ease 20.66s forwards;"><g data-plant="leaf"><g transform="translate(396 24)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    </g>
+    <g class="growth-cell" data-cell="25,6" style="transform-origin:317px 89px; animation: bloom-pop 0.4s ease 71.02s;">
     <rect x="312" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 20.10s forwards;"/>
     <g style="opacity:0; transform-origin:317px 89px; animation: plant-appear 0.5s ease 21.36s forwards;"><g data-plant="blossom"><g transform="translate(312 84)" shape-rendering="crispEdges"><path fill="#4e75a8" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#93c5fd" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#e1f0ff" d="M4 1h1v1h-1z"/><path fill="#fef08a" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="27,4" style="transform-origin:341px 65px; animation: bloom-pop 0.4s ease 68.41s;">
-    <rect x="336" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 20.45s forwards;"/>
-    <g style="opacity:0; transform-origin:341px 65px; animation: plant-appear 0.5s ease 21.71s forwards;"><g data-plant="bud"><g transform="translate(336 60)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#4e75a8" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#e1f0ff" d="M4 1h1v1h-1z"/><path fill="#93c5fd" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="33,0" style="transform-origin:413px 17px; animation: bloom-pop 0.4s ease 71.50s;">
+    <rect x="408" y="12" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 21.85s forwards;"/>
+    <g style="opacity:0; transform-origin:413px 17px; animation: plant-appear 0.5s ease 23.11s forwards;"><g data-plant="bud"><g transform="translate(408 12)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#a054ad" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe0ff" d="M4 1h1v1h-1z"/><path fill="#f0abfc" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="24,6" style="transform-origin:305px 89px; animation: bloom-pop 0.4s ease 68.65s;">
+    <g class="growth-cell" data-cell="24,6" style="transform-origin:305px 89px; animation: bloom-pop 0.4s ease 71.10s;">
     <rect x="300" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 22.20s forwards;"/>
     <g style="opacity:0; transform-origin:305px 89px; animation: plant-appear 0.5s ease 23.46s forwards;"><g data-plant="blossom"><g transform="translate(300 84)" shape-rendering="crispEdges"><path fill="#4e75a8" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#93c5fd" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#e1f0ff" d="M4 1h1v1h-1z"/><path fill="#fef08a" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="27,5" style="transform-origin:341px 77px; animation: bloom-pop 0.4s ease 68.49s;">
-    <rect x="336" y="72" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 22.20s forwards;"/>
-    <g style="opacity:0; transform-origin:341px 77px; animation: plant-appear 0.5s ease 23.46s forwards;"><g data-plant="leaf"><g transform="translate(336 72)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="33,2" style="transform-origin:413px 41px; animation: bloom-pop 0.4s ease 71.34s;">
+    <rect x="408" y="36" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 23.95s forwards;"/>
+    <g style="opacity:0; transform-origin:413px 41px; animation: plant-appear 0.5s ease 25.21s forwards;"><g data-plant="leaf"><g transform="translate(408 36)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="27,6" style="transform-origin:341px 89px; animation: bloom-pop 0.4s ease 68.57s;">
-    <rect x="336" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 24.30s forwards;"/>
-    <g style="opacity:0; transform-origin:341px 89px; animation: plant-appear 0.5s ease 25.56s forwards;"><g data-plant="blossom"><g transform="translate(336 84)" shape-rendering="crispEdges"><path fill="#ac723d" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#fdba74" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe7c5" d="M4 1h1v1h-1z"/><path fill="#fef9c3" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
-    <g style="opacity:0; transform-origin:341px 89px; animation: plant-appear 0.4s ease 25.86s forwards;"><g><rect x="343" y="85" width="1" height="1" fill="#1c1917"/><rect x="342" y="86" width="1" height="1" fill="#dc2626"/><rect x="343" y="86" width="1" height="1" fill="#1c1917"/><rect x="344" y="86" width="1" height="1" fill="#dc2626"/><rect x="342" y="87" width="1" height="1" fill="#dc2626"/><rect x="343" y="87" width="1" height="1" fill="#1c1917"/><rect x="344" y="87" width="1" height="1" fill="#dc2626"/><rect x="343" y="88" width="1" height="1" fill="#1c1917"/><rect x="344" y="85" width="1" height="1" fill="#ffffff"/></g></g>
-    </g>
-    <g class="growth-cell" data-cell="26,6" style="transform-origin:329px 89px; animation: bloom-pop 0.4s ease 68.49s;">
+    <g class="growth-cell" data-cell="26,6" style="transform-origin:329px 89px; animation: bloom-pop 0.4s ease 70.94s;">
     <rect x="324" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 24.65s forwards;"/>
     <g style="opacity:0; transform-origin:329px 89px; animation: plant-appear 0.5s ease 25.91s forwards;"><g data-plant="bud"><g transform="translate(324 84)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#b45255" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fca5a5" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     <g style="opacity:0; transform-origin:329px 89px; animation: plant-appear 0.4s ease 26.21s forwards;"><g><rect x="331" y="85" width="1" height="1" fill="#1c1917"/><rect x="330" y="86" width="1" height="1" fill="#dc2626"/><rect x="331" y="86" width="1" height="1" fill="#1c1917"/><rect x="332" y="86" width="1" height="1" fill="#dc2626"/><rect x="330" y="87" width="1" height="1" fill="#dc2626"/><rect x="331" y="87" width="1" height="1" fill="#1c1917"/><rect x="332" y="87" width="1" height="1" fill="#dc2626"/><rect x="331" y="88" width="1" height="1" fill="#1c1917"/><rect x="332" y="85" width="1" height="1" fill="#ffffff"/></g></g>
     </g>
-    <g class="growth-cell" data-cell="28,6" style="transform-origin:353px 89px; animation: bloom-pop 0.4s ease 68.65s;">
-    <rect x="348" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 26.40s forwards;"/>
-    <g style="opacity:0; transform-origin:353px 89px; animation: plant-appear 0.5s ease 27.66s forwards;"><g data-plant="bud"><g transform="translate(348 84)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ac723d" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe7c5" d="M4 1h1v1h-1z"/><path fill="#fdba74" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="33,3" style="transform-origin:413px 53px; animation: bloom-pop 0.4s ease 71.26s;">
+    <rect x="408" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 26.05s forwards;"/>
+    <g style="opacity:0; transform-origin:413px 53px; animation: plant-appear 0.5s ease 27.31s forwards;"><g data-plant="blossom"><g transform="translate(408 48)" shape-rendering="crispEdges"><path fill="#b45255" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#fca5a5" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fcd34d" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="26,3" style="transform-origin:329px 53px; animation: bloom-pop 0.4s ease 68.25s;">
+    <g class="growth-cell" data-cell="26,3" style="transform-origin:329px 53px; animation: bloom-pop 0.4s ease 70.70s;">
     <rect x="324" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 27.45s forwards;"/>
     <g style="opacity:0; transform-origin:329px 53px; animation: plant-appear 0.5s ease 28.71s forwards;"><g data-plant="blossom"><g transform="translate(324 48)" shape-rendering="crispEdges"><path fill="#ac723d" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#fdba74" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe7c5" d="M4 1h1v1h-1z"/><path fill="#fef9c3" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="29,6" style="transform-origin:365px 89px; animation: bloom-pop 0.4s ease 68.73s;">
-    <rect x="360" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 28.50s forwards;"/>
-    <g style="opacity:0; transform-origin:365px 89px; animation: plant-appear 0.5s ease 29.76s forwards;"><g data-plant="bud"><g transform="translate(360 84)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ac723d" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe7c5" d="M4 1h1v1h-1z"/><path fill="#fdba74" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="33,4" style="transform-origin:413px 65px; animation: bloom-pop 0.4s ease 71.34s;">
+    <rect x="408" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 28.15s forwards;"/>
+    <g style="opacity:0; transform-origin:413px 65px; animation: plant-appear 0.5s ease 29.41s forwards;"><g data-plant="bud"><g transform="translate(408 60)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#b45255" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fca5a5" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="26,2" style="transform-origin:329px 41px; animation: bloom-pop 0.4s ease 68.33s;">
+    <g class="growth-cell" data-cell="26,2" style="transform-origin:329px 41px; animation: bloom-pop 0.4s ease 70.78s;">
     <rect x="324" y="36" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 29.55s forwards;"/>
     <g style="opacity:0; transform-origin:329px 41px; animation: plant-appear 0.5s ease 30.81s forwards;"><g data-plant="bud"><g transform="translate(324 36)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ad427b" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe2f0" d="M4 1h1v1h-1z"/><path fill="#f9a8d4" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="30,5" style="transform-origin:377px 77px; animation: bloom-pop 0.4s ease 68.73s;">
-    <rect x="372" y="72" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 30.95s forwards;"/>
-    <g style="opacity:0; transform-origin:377px 77px; animation: plant-appear 0.5s ease 32.21s forwards;"><g data-plant="blossom"><g transform="translate(372 72)" shape-rendering="crispEdges"><path fill="#4e75a8" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#93c5fd" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#e1f0ff" d="M4 1h1v1h-1z"/><path fill="#fef08a" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="32,4" style="transform-origin:401px 65px; animation: bloom-pop 0.4s ease 71.26s;">
+    <rect x="396" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 29.90s forwards;"/>
+    <g style="opacity:0; transform-origin:401px 65px; animation: plant-appear 0.5s ease 31.16s forwards;"><g data-plant="leaf"><g transform="translate(396 60)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="26,1" style="transform-origin:329px 29px; animation: bloom-pop 0.4s ease 68.41s;">
+    <g class="growth-cell" data-cell="26,1" style="transform-origin:329px 29px; animation: bloom-pop 0.4s ease 70.86s;">
     <rect x="324" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 31.65s forwards;"/>
     <g style="opacity:0; transform-origin:329px 29px; animation: plant-appear 0.5s ease 32.91s forwards;"><g data-plant="bud"><g transform="translate(324 24)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ad427b" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe2f0" d="M4 1h1v1h-1z"/><path fill="#f9a8d4" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="31,5" style="transform-origin:389px 77px; animation: bloom-pop 0.4s ease 68.81s;">
-    <rect x="384" y="72" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 33.05s forwards;"/>
-    <g style="opacity:0; transform-origin:389px 77px; animation: plant-appear 0.5s ease 34.31s forwards;"><g data-plant="bud"><g transform="translate(384 72)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#b45255" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fca5a5" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="31,3" style="transform-origin:389px 53px; animation: bloom-pop 0.4s ease 71.10s;">
+    <rect x="384" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 32.00s forwards;"/>
+    <g style="opacity:0; transform-origin:389px 53px; animation: plant-appear 0.5s ease 33.26s forwards;"><g data-plant="leaf"><g transform="translate(384 48)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="25,1" style="transform-origin:317px 29px; animation: bloom-pop 0.4s ease 68.49s;">
+    <g class="growth-cell" data-cell="25,1" style="transform-origin:317px 29px; animation: bloom-pop 0.4s ease 70.94s;">
     <rect x="312" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 33.75s forwards;"/>
     <g style="opacity:0; transform-origin:317px 29px; animation: plant-appear 0.5s ease 35.01s forwards;"><g data-plant="oak"><g transform="translate(312 24)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM1 3h1v1h-1zM7 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM5 5h1v1h-1zM2 8h1v1h-1zM6 8h1v1h-1z"/><path fill="#4e9a58" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h1v1h-1zM4 2h2v1h-2zM2 3h3v1h-3zM3 4h2v1h-2z"/><path fill="#a8d98a" d="M4 1h1v1h-1zM3 2h1v1h-1z"/><path fill="#245538" d="M6 2h1v1h-1zM5 3h2v1h-2zM5 4h1v1h-1z"/><path fill="#78502e" d="M4 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM3 7h1v1h-1zM5 7h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1z"/><path fill="#d39c62" d="M4 6h1v1h-1zM4 7h1v1h-1zM4 8h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="31,3" style="transform-origin:389px 53px; animation: bloom-pop 0.4s ease 68.65s;">
-    <rect x="384" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 35.15s forwards;"/>
-    <g style="opacity:0; transform-origin:389px 53px; animation: plant-appear 0.5s ease 36.41s forwards;"><g data-plant="leaf"><g transform="translate(384 48)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="30,3" style="transform-origin:377px 53px; animation: bloom-pop 0.4s ease 71.02s;">
+    <rect x="372" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 33.75s forwards;"/>
+    <g style="opacity:0; transform-origin:377px 53px; animation: plant-appear 0.5s ease 35.01s forwards;"><g data-plant="leaf"><g transform="translate(372 48)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="25,0" style="transform-origin:317px 17px; animation: bloom-pop 0.4s ease 68.57s;">
+    <g class="growth-cell" data-cell="25,0" style="transform-origin:317px 17px; animation: bloom-pop 0.4s ease 71.02s;">
     <rect x="312" y="12" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 35.85s forwards;"/>
     <g style="opacity:0; transform-origin:317px 17px; animation: plant-appear 0.5s ease 37.11s forwards;"><g data-plant="bud"><g transform="translate(312 12)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#7960ad" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#eee5ff" d="M4 1h1v1h-1z"/><path fill="#c4b5fd" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="30,3" style="transform-origin:377px 53px; animation: bloom-pop 0.4s ease 68.57s;">
-    <rect x="372" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 36.90s forwards;"/>
-    <g style="opacity:0; transform-origin:377px 53px; animation: plant-appear 0.5s ease 38.16s forwards;"><g data-plant="leaf"><g transform="translate(372 48)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="29,3" style="transform-origin:365px 53px; animation: bloom-pop 0.4s ease 70.94s;">
+    <rect x="360" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 35.85s forwards;"/>
+    <g style="opacity:0; transform-origin:365px 53px; animation: plant-appear 0.5s ease 37.11s forwards;"><g data-plant="bud"><g transform="translate(360 48)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#4e75a8" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#e1f0ff" d="M4 1h1v1h-1z"/><path fill="#93c5fd" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="31,1" style="transform-origin:389px 29px; animation: bloom-pop 0.4s ease 68.81s;">
-    <rect x="384" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 39.35s forwards;"/>
-    <g style="opacity:0; transform-origin:389px 29px; animation: plant-appear 0.5s ease 40.61s forwards;"><g data-plant="leaf"><g transform="translate(384 24)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="29,4" style="transform-origin:365px 65px; animation: bloom-pop 0.4s ease 71.02s;">
+    <rect x="360" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 37.95s forwards;"/>
+    <g style="opacity:0; transform-origin:365px 65px; animation: plant-appear 0.5s ease 39.21s forwards;"><g data-plant="bud"><g transform="translate(360 60)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#b45255" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fca5a5" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g style="opacity:0; transform-origin:365px 65px; animation: plant-appear 0.4s ease 39.51s forwards;"><g><rect x="367" y="61" width="1" height="1" fill="#1c1917"/><rect x="366" y="62" width="1" height="1" fill="#dc2626"/><rect x="367" y="62" width="1" height="1" fill="#1c1917"/><rect x="368" y="62" width="1" height="1" fill="#dc2626"/><rect x="366" y="63" width="1" height="1" fill="#dc2626"/><rect x="367" y="63" width="1" height="1" fill="#1c1917"/><rect x="368" y="63" width="1" height="1" fill="#dc2626"/><rect x="367" y="64" width="1" height="1" fill="#1c1917"/><rect x="368" y="61" width="1" height="1" fill="#ffffff"/></g></g>
     </g>
-    <g class="growth-cell" data-cell="30,2" style="transform-origin:377px 41px; animation: bloom-pop 0.4s ease 68.65s;">
-    <rect x="372" y="36" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 40.05s forwards;"/>
-    <g style="opacity:0; transform-origin:377px 41px; animation: plant-appear 0.5s ease 41.31s forwards;"><g data-plant="bud"><g transform="translate(372 36)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ad427b" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe2f0" d="M4 1h1v1h-1z"/><path fill="#f9a8d4" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="27,4" style="transform-origin:341px 65px; animation: bloom-pop 0.4s ease 70.86s;">
+    <rect x="336" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 39.70s forwards;"/>
+    <g style="opacity:0; transform-origin:341px 65px; animation: plant-appear 0.5s ease 40.96s forwards;"><g data-plant="bud"><g transform="translate(336 60)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#4e75a8" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#e1f0ff" d="M4 1h1v1h-1z"/><path fill="#93c5fd" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="32,1" style="transform-origin:401px 29px; animation: bloom-pop 0.4s ease 68.89s;">
-    <rect x="396" y="24" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 41.10s forwards;"/>
-    <g style="opacity:0; transform-origin:401px 29px; animation: plant-appear 0.5s ease 42.36s forwards;"><g data-plant="leaf"><g transform="translate(396 24)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="29,6" style="transform-origin:365px 89px; animation: bloom-pop 0.4s ease 71.18s;">
+    <rect x="360" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 40.40s forwards;"/>
+    <g style="opacity:0; transform-origin:365px 89px; animation: plant-appear 0.5s ease 41.66s forwards;"><g data-plant="bud"><g transform="translate(360 84)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ac723d" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe7c5" d="M4 1h1v1h-1z"/><path fill="#fdba74" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="33,2" style="transform-origin:413px 41px; animation: bloom-pop 0.4s ease 68.89s;">
-    <rect x="408" y="36" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 42.50s forwards;"/>
-    <g style="opacity:0; transform-origin:413px 41px; animation: plant-appear 0.5s ease 43.76s forwards;"><g data-plant="leaf"><g transform="translate(408 36)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="27,5" style="transform-origin:341px 77px; animation: bloom-pop 0.4s ease 70.94s;">
+    <rect x="336" y="72" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 41.45s forwards;"/>
+    <g style="opacity:0; transform-origin:341px 77px; animation: plant-appear 0.5s ease 42.71s forwards;"><g data-plant="leaf"><g transform="translate(336 72)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="33,0" style="transform-origin:413px 17px; animation: bloom-pop 0.4s ease 69.05s;">
-    <rect x="408" y="12" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 43.55s forwards;"/>
-    <g style="opacity:0; transform-origin:413px 17px; animation: plant-appear 0.5s ease 44.81s forwards;"><g data-plant="bud"><g transform="translate(408 12)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#a054ad" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe0ff" d="M4 1h1v1h-1z"/><path fill="#f0abfc" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="28,6" style="transform-origin:353px 89px; animation: bloom-pop 0.4s ease 71.10s;">
+    <rect x="348" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 42.50s forwards;"/>
+    <g style="opacity:0; transform-origin:353px 89px; animation: plant-appear 0.5s ease 43.76s forwards;"><g data-plant="bud"><g transform="translate(348 84)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ac723d" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe7c5" d="M4 1h1v1h-1z"/><path fill="#fdba74" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="33,3" style="transform-origin:413px 53px; animation: bloom-pop 0.4s ease 68.81s;">
-    <rect x="408" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 44.60s forwards;"/>
-    <g style="opacity:0; transform-origin:413px 53px; animation: plant-appear 0.5s ease 45.86s forwards;"><g data-plant="blossom"><g transform="translate(408 48)" shape-rendering="crispEdges"><path fill="#b45255" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#fca5a5" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fcd34d" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="27,6" style="transform-origin:341px 89px; animation: bloom-pop 0.4s ease 71.02s;">
+    <rect x="336" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 43.55s forwards;"/>
+    <g style="opacity:0; transform-origin:341px 89px; animation: plant-appear 0.5s ease 44.81s forwards;"><g data-plant="blossom"><g transform="translate(336 84)" shape-rendering="crispEdges"><path fill="#ac723d" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#fdba74" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe7c5" d="M4 1h1v1h-1z"/><path fill="#fef9c3" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
+    <g style="opacity:0; transform-origin:341px 89px; animation: plant-appear 0.4s ease 45.11s forwards;"><g><rect x="343" y="85" width="1" height="1" fill="#1c1917"/><rect x="342" y="86" width="1" height="1" fill="#dc2626"/><rect x="343" y="86" width="1" height="1" fill="#1c1917"/><rect x="344" y="86" width="1" height="1" fill="#dc2626"/><rect x="342" y="87" width="1" height="1" fill="#dc2626"/><rect x="343" y="87" width="1" height="1" fill="#1c1917"/><rect x="344" y="87" width="1" height="1" fill="#dc2626"/><rect x="343" y="88" width="1" height="1" fill="#1c1917"/><rect x="344" y="85" width="1" height="1" fill="#ffffff"/></g></g>
     </g>
-    <g class="growth-cell" data-cell="34,3" style="transform-origin:425px 53px; animation: bloom-pop 0.4s ease 68.89s;">
-    <rect x="420" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 46.70s forwards;"/>
-    <g style="opacity:0; transform-origin:425px 53px; animation: plant-appear 0.5s ease 47.96s forwards;"><g data-plant="bud"><g transform="translate(420 48)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ac723d" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe7c5" d="M4 1h1v1h-1z"/><path fill="#fdba74" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="30,5" style="transform-origin:377px 77px; animation: bloom-pop 0.4s ease 71.18s;">
+    <rect x="372" y="72" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 45.30s forwards;"/>
+    <g style="opacity:0; transform-origin:377px 77px; animation: plant-appear 0.5s ease 46.56s forwards;"><g data-plant="blossom"><g transform="translate(372 72)" shape-rendering="crispEdges"><path fill="#4e75a8" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#93c5fd" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#e1f0ff" d="M4 1h1v1h-1z"/><path fill="#fef08a" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="33,4" style="transform-origin:413px 65px; animation: bloom-pop 0.4s ease 68.89s;">
-    <rect x="408" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 46.70s forwards;"/>
-    <g style="opacity:0; transform-origin:413px 65px; animation: plant-appear 0.5s ease 47.96s forwards;"><g data-plant="bud"><g transform="translate(408 60)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#b45255" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fca5a5" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="31,5" style="transform-origin:389px 77px; animation: bloom-pop 0.4s ease 71.26s;">
+    <rect x="384" y="72" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 47.05s forwards;"/>
+    <g style="opacity:0; transform-origin:389px 77px; animation: plant-appear 0.5s ease 48.31s forwards;"><g data-plant="bud"><g transform="translate(384 72)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#b45255" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fca5a5" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="32,4" style="transform-origin:401px 65px; animation: bloom-pop 0.4s ease 68.81s;">
-    <rect x="396" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 48.45s forwards;"/>
-    <g style="opacity:0; transform-origin:401px 65px; animation: plant-appear 0.5s ease 49.71s forwards;"><g data-plant="leaf"><g transform="translate(396 60)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="32,6" style="transform-origin:401px 89px; animation: bloom-pop 0.4s ease 71.42s;">
+    <rect x="396" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 47.75s forwards;"/>
+    <g style="opacity:0; transform-origin:401px 89px; animation: plant-appear 0.5s ease 49.01s forwards;"><g data-plant="leaf"><g transform="translate(396 84)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="35,4" style="transform-origin:437px 65px; animation: bloom-pop 0.4s ease 69.05s;">
-    <rect x="432" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 48.80s forwards;"/>
-    <g style="opacity:0; transform-origin:437px 65px; animation: plant-appear 0.5s ease 50.06s forwards;"><g data-plant="leaf"><g transform="translate(432 60)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="33,5" style="transform-origin:413px 77px; animation: bloom-pop 0.4s ease 71.42s;">
+    <rect x="408" y="72" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 49.15s forwards;"/>
+    <g style="opacity:0; transform-origin:413px 77px; animation: plant-appear 0.5s ease 50.41s forwards;"><g data-plant="leaf"><g transform="translate(408 72)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="36,4" style="transform-origin:449px 65px; animation: bloom-pop 0.4s ease 69.13s;">
-    <rect x="444" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 50.55s forwards;"/>
-    <g style="opacity:0; transform-origin:449px 65px; animation: plant-appear 0.5s ease 51.81s forwards;"><g data-plant="leaf"><g transform="translate(444 60)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="35,6" style="transform-origin:437px 89px; animation: bloom-pop 0.4s ease 71.66s;">
+    <rect x="432" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 50.20s forwards;"/>
+    <g style="opacity:0; transform-origin:437px 89px; animation: plant-appear 0.5s ease 51.46s forwards;"><g data-plant="leaf"><g transform="translate(432 84)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="32,6" style="transform-origin:401px 89px; animation: bloom-pop 0.4s ease 68.97s;">
-    <rect x="396" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 50.55s forwards;"/>
-    <g style="opacity:0; transform-origin:401px 89px; animation: plant-appear 0.5s ease 51.81s forwards;"><g data-plant="leaf"><g transform="translate(396 84)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="34,3" style="transform-origin:425px 53px; animation: bloom-pop 0.4s ease 71.34s;">
+    <rect x="420" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 51.95s forwards;"/>
+    <g style="opacity:0; transform-origin:425px 53px; animation: plant-appear 0.5s ease 53.21s forwards;"><g data-plant="bud"><g transform="translate(420 48)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ac723d" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe7c5" d="M4 1h1v1h-1z"/><path fill="#fdba74" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="36,3" style="transform-origin:449px 53px; animation: bloom-pop 0.4s ease 69.05s;">
-    <rect x="444" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 52.30s forwards;"/>
-    <g style="opacity:0; transform-origin:449px 53px; animation: plant-appear 0.5s ease 53.56s forwards;"><g data-plant="leaf"><g transform="translate(444 48)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="35,4" style="transform-origin:437px 65px; animation: bloom-pop 0.4s ease 71.50s;">
+    <rect x="432" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 52.30s forwards;"/>
+    <g style="opacity:0; transform-origin:437px 65px; animation: plant-appear 0.5s ease 53.56s forwards;"><g data-plant="leaf"><g transform="translate(432 60)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="33,5" style="transform-origin:413px 77px; animation: bloom-pop 0.4s ease 68.97s;">
-    <rect x="408" y="72" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 52.65s forwards;"/>
-    <g style="opacity:0; transform-origin:413px 77px; animation: plant-appear 0.5s ease 53.91s forwards;"><g data-plant="leaf"><g transform="translate(408 72)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="36,3" style="transform-origin:449px 53px; animation: bloom-pop 0.4s ease 71.50s;">
+    <rect x="444" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 54.05s forwards;"/>
+    <g style="opacity:0; transform-origin:449px 53px; animation: plant-appear 0.5s ease 55.31s forwards;"><g data-plant="leaf"><g transform="translate(444 48)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="38,4" style="transform-origin:473px 65px; animation: bloom-pop 0.4s ease 69.29s;">
-    <rect x="468" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 54.75s forwards;"/>
-    <g style="opacity:0; transform-origin:473px 65px; animation: plant-appear 0.5s ease 56.01s forwards;"><g data-plant="leaf"><g transform="translate(468 60)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="36,4" style="transform-origin:449px 65px; animation: bloom-pop 0.4s ease 71.58s;">
+    <rect x="444" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 54.05s forwards;"/>
+    <g style="opacity:0; transform-origin:449px 65px; animation: plant-appear 0.5s ease 55.31s forwards;"><g data-plant="leaf"><g transform="translate(444 60)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="35,6" style="transform-origin:437px 89px; animation: bloom-pop 0.4s ease 69.21s;">
-    <rect x="432" y="84" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 55.10s forwards;"/>
-    <g style="opacity:0; transform-origin:437px 89px; animation: plant-appear 0.5s ease 56.36s forwards;"><g data-plant="leaf"><g transform="translate(432 84)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="38,4" style="transform-origin:473px 65px; animation: bloom-pop 0.4s ease 71.74s;">
+    <rect x="468" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 56.50s forwards;"/>
+    <g style="opacity:0; transform-origin:473px 65px; animation: plant-appear 0.5s ease 57.76s forwards;"><g data-plant="leaf"><g transform="translate(468 60)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="39,2" style="transform-origin:485px 41px; animation: bloom-pop 0.4s ease 69.37s;">
+    <g class="growth-cell" data-cell="39,2" style="transform-origin:485px 41px; animation: bloom-pop 0.4s ease 71.82s;">
     <rect x="480" y="36" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 57.20s forwards;"/>
     <g style="opacity:0; transform-origin:485px 41px; animation: plant-appear 0.5s ease 58.46s forwards;"><g data-plant="leaf"><g transform="translate(480 36)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="40,0" style="transform-origin:497px 17px; animation: bloom-pop 0.4s ease 69.61s;">
+    <g class="growth-cell" data-cell="42,4" style="transform-origin:521px 65px; animation: bloom-pop 0.4s ease 72.06s;">
+    <rect x="516" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 59.65s forwards;"/>
+    <g style="opacity:0; transform-origin:521px 65px; animation: plant-appear 0.5s ease 60.91s forwards;"><g data-plant="blossom"><g transform="translate(516 60)" shape-rendering="crispEdges"><path fill="#a054ad" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#f0abfc" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe0ff" d="M4 1h1v1h-1z"/><path fill="#fbbf24" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
+    </g>
+    <g class="growth-cell" data-cell="40,0" style="transform-origin:497px 17px; animation: bloom-pop 0.4s ease 72.06s;">
     <rect x="492" y="12" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 60.00s forwards;"/>
     <g style="opacity:0; transform-origin:497px 17px; animation: plant-appear 0.5s ease 61.26s forwards;"><g data-plant="bud"><g transform="translate(492 12)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#b45255" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe1d6" d="M4 1h1v1h-1z"/><path fill="#fca5a5" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="42,4" style="transform-origin:521px 65px; animation: bloom-pop 0.4s ease 69.61s;">
-    <rect x="516" y="60" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 60.00s forwards;"/>
-    <g style="opacity:0; transform-origin:521px 65px; animation: plant-appear 0.5s ease 61.26s forwards;"><g data-plant="blossom"><g transform="translate(516 60)" shape-rendering="crispEdges"><path fill="#a054ad" d="M3 0h1v1h-1zM5 0h1v1h-1zM2 1h1v1h-1zM6 1h1v1h-1zM1 2h1v1h-1zM7 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#f0abfc" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h2v1h-2zM5 2h2v1h-2zM3 3h3v1h-3z"/><path fill="#ffe0ff" d="M4 1h1v1h-1z"/><path fill="#fbbf24" d="M4 2h1v1h-1z"/><path fill="#4ade80" d="M3 4h1v1h-1zM5 4h1v1h-1zM2 5h1v1h-1zM6 5h1v1h-1z"/><path fill="#22c55e" d="M4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/><path fill="#15351f" d="M4 8h1v1h-1z"/></g></g></g>
+    <g class="growth-cell" data-cell="48,3" style="transform-origin:593px 53px; animation: bloom-pop 0.4s ease 72.46s;">
+    <rect x="588" y="48" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 63.50s forwards;"/>
+    <g style="opacity:0; transform-origin:593px 53px; animation: plant-appear 0.5s ease 64.76s forwards;"><g data-plant="leaf"><g transform="translate(588 48)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
     </g>
-    <g class="growth-cell" data-cell="50,5" style="transform-origin:617px 77px; animation: bloom-pop 0.4s ease 70.33s;">
-    <rect x="612" y="72" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 64.55s forwards;"/>
-    <g style="opacity:0; transform-origin:617px 77px; animation: plant-appear 0.5s ease 65.81s forwards;"><g data-plant="leaf"><g transform="translate(612 72)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
-    </g>
-    <g class="growth-cell" data-cell="50,2" style="transform-origin:617px 41px; animation: bloom-pop 0.4s ease 70.25s;">
+    <g class="growth-cell" data-cell="50,2" style="transform-origin:617px 41px; animation: bloom-pop 0.4s ease 72.70s;">
     <rect x="612" y="36" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-3 1.8s ease 65.95s forwards;"/>
     <g style="opacity:0; transform-origin:617px 41px; animation: plant-appear 0.5s ease 67.21s forwards;"><g data-plant="bud"><g transform="translate(612 36)" shape-rendering="crispEdges"><path fill="#15351f" d="M3 0h3v1h-3zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1z"/><path fill="#ad427b" d="M3 1h1v1h-1zM5 1h1v1h-1z"/><path fill="#ffe2f0" d="M4 1h1v1h-1z"/><path fill="#f9a8d4" d="M3 2h3v1h-3z"/><path fill="#4ade80" d="M3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1z"/><path fill="#22c55e" d="M4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1z"/></g></g></g>
+    </g>
+    <g class="growth-cell" data-cell="50,5" style="transform-origin:617px 77px; animation: bloom-pop 0.4s ease 72.78s;">
+    <rect x="612" y="72" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-2 1.8s ease 66.30s forwards;"/>
+    <g style="opacity:0; transform-origin:617px 77px; animation: plant-appear 0.5s ease 67.56s forwards;"><g data-plant="leaf"><g transform="translate(612 72)" shape-rendering="crispEdges"><path fill="#4ade80" d="M3 2h1v1h-1zM5 2h1v1h-1zM2 3h1v1h-1zM6 3h1v1h-1z"/><path fill="#22c55e" d="M4 2h1v1h-1zM4 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM4 6h1v1h-1z"/></g></g></g>
+    </g>
+    <g class="growth-cell" data-cell="52,2" style="transform-origin:641px 41px; animation: bloom-pop 0.4s ease 72.86s;">
+    <rect x="636" y="36" width="10" height="10" rx="2" fill="#2a1f14" style="animation: grow-to-4 1.8s ease 68.40s forwards;"/>
+    <g style="opacity:0; transform-origin:641px 41px; animation: plant-appear 0.5s ease 69.66s forwards;"><g data-plant="pine"><g transform="translate(636 36)" shape-rendering="crispEdges"><path fill="#a8d98a" d="M4 0h1v1h-1zM4 2h1v1h-1z"/><path fill="#15351f" d="M3 1h1v1h-1zM5 1h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1zM3 3h1v1h-1zM5 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM1 5h1v1h-1zM7 5h1v1h-1zM3 6h1v1h-1zM5 6h1v1h-1zM3 8h3v1h-3z"/><path fill="#4e9a58" d="M4 1h1v1h-1zM3 2h1v1h-1zM4 3h1v1h-1zM3 4h2v1h-2zM2 5h3v1h-3z"/><path fill="#245538" d="M5 2h1v1h-1zM5 4h1v1h-1zM5 5h2v1h-2z"/><path fill="#78502e" d="M4 6h1v1h-1zM3 7h1v1h-1zM5 7h1v1h-1z"/><path fill="#d39c62" d="M4 7h1v1h-1z"/></g></g></g>
     </g>
     <g opacity="0.5"><g><rect x="14" y="17" width="1" height="1" fill="#65a30d"/><rect x="15" y="16" width="1" height="1" fill="#84cc16"/><rect x="15" y="17" width="1" height="1" fill="#65a30d"/><rect x="18" y="17" width="1" height="1" fill="#65a30d"/><rect x="19" y="16" width="1" height="1" fill="#84cc16"/><rect x="19" y="17" width="1" height="1" fill="#65a30d"/></g></g>
     <g opacity="0.6"><g><rect x="15" y="52" width="1" height="1" fill="#ef4444"/><rect x="16" y="52" width="1" height="1" fill="#ef4444"/><rect x="17" y="52" width="1" height="1" fill="#ef4444"/><rect x="14" y="53" width="1" height="1" fill="#ef4444"/><rect x="15" y="53" width="1" height="1" fill="#fef3c7"/><rect x="16" y="53" width="1" height="1" fill="#ef4444"/><rect x="17" y="53" width="1" height="1" fill="#fef3c7"/><rect x="18" y="53" width="1" height="1" fill="#ef4444"/><rect x="15" y="54" width="1" height="1" fill="#e5e1d8"/><rect x="16" y="54" width="1" height="1" fill="#e5e1d8"/><rect x="17" y="54" width="1" height="1" fill="#e5e1d8"/><rect x="16" y="55" width="1" height="1" fill="#e5e1d8"/></g></g>
@@ -967,7 +977,6 @@
     <g opacity="0.5"><g><rect x="566" y="78" width="1" height="1" fill="#6b7280"/><rect x="567" y="78" width="1" height="1" fill="#9ca3af"/><rect x="567" y="79" width="1" height="1" fill="#6b7280"/><rect x="570" y="77" width="1" height="1" fill="#4b5563"/><rect x="571" y="77" width="1" height="1" fill="#9ca3af"/><rect x="570" y="78" width="1" height="1" fill="#9ca3af"/><rect x="571" y="78" width="1" height="1" fill="#6b7280"/></g></g>
     <g opacity="0.6"><g><rect x="579" y="76" width="1" height="1" fill="#78350f"/><rect x="580" y="76" width="1" height="1" fill="#78350f"/><rect x="581" y="76" width="1" height="1" fill="#78350f"/><rect x="578" y="77" width="1" height="1" fill="#78350f"/><rect x="579" y="77" width="1" height="1" fill="#6b5c4a"/><rect x="580" y="77" width="1" height="1" fill="#78350f"/><rect x="581" y="77" width="1" height="1" fill="#6b5c4a"/><rect x="582" y="77" width="1" height="1" fill="#78350f"/><rect x="579" y="78" width="1" height="1" fill="#92400e"/><rect x="580" y="78" width="1" height="1" fill="#92400e"/><rect x="581" y="78" width="1" height="1" fill="#92400e"/><rect x="580" y="79" width="1" height="1" fill="#92400e"/></g></g>
     <g opacity="0.6"><g><rect x="591" y="28" width="1" height="1" fill="#a78bfa"/><rect x="592" y="28" width="1" height="1" fill="#a78bfa"/><rect x="593" y="28" width="1" height="1" fill="#a78bfa"/><rect x="590" y="29" width="1" height="1" fill="#a78bfa"/><rect x="591" y="29" width="1" height="1" fill="#fef3c7"/><rect x="592" y="29" width="1" height="1" fill="#a78bfa"/><rect x="593" y="29" width="1" height="1" fill="#fef3c7"/><rect x="594" y="29" width="1" height="1" fill="#a78bfa"/><rect x="591" y="30" width="1" height="1" fill="#e5e1d8"/><rect x="592" y="30" width="1" height="1" fill="#e5e1d8"/><rect x="593" y="30" width="1" height="1" fill="#e5e1d8"/><rect x="592" y="31" width="1" height="1" fill="#e5e1d8"/></g></g>
-    <g opacity="0.5"><g><rect x="591" y="52" width="1" height="1" fill="#84cc16"/><rect x="591" y="53" width="1" height="1" fill="#65a30d"/><rect x="593" y="51" width="1" height="1" fill="#84cc16"/><rect x="593" y="52" width="1" height="1" fill="#65a30d"/><rect x="593" y="53" width="1" height="1" fill="#65a30d"/><rect x="595" y="53" width="1" height="1" fill="#84cc16"/><rect x="595" y="54" width="1" height="1" fill="#65a30d"/></g></g>
     <g opacity="0.5"><g><rect x="591" y="88" width="1" height="1" fill="#84cc16"/><rect x="591" y="89" width="1" height="1" fill="#65a30d"/><rect x="593" y="87" width="1" height="1" fill="#84cc16"/><rect x="593" y="88" width="1" height="1" fill="#65a30d"/><rect x="593" y="89" width="1" height="1" fill="#65a30d"/><rect x="595" y="89" width="1" height="1" fill="#84cc16"/><rect x="595" y="90" width="1" height="1" fill="#65a30d"/></g></g>
     <g opacity="0.5"><g><rect x="603" y="16" width="1" height="1" fill="#84cc16"/><rect x="603" y="17" width="1" height="1" fill="#65a30d"/><rect x="605" y="15" width="1" height="1" fill="#84cc16"/><rect x="605" y="16" width="1" height="1" fill="#65a30d"/><rect x="605" y="17" width="1" height="1" fill="#65a30d"/><rect x="607" y="17" width="1" height="1" fill="#84cc16"/><rect x="607" y="18" width="1" height="1" fill="#65a30d"/></g></g>
     <g opacity="0.5"><g><rect x="602" y="65" width="1" height="1" fill="#9ca3af"/><rect x="605" y="64" width="1" height="1" fill="#6b7280"/><rect x="607" y="66" width="1" height="1" fill="#4b5563"/><rect x="603" y="67" width="1" height="1" fill="#6b7280"/></g></g>
@@ -988,7 +997,7 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 1.03500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="30,1" data-actor="1" transform="translate(377, 29)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="30,2" data-actor="1" transform="translate(377, 41)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 1.10500s both;"/>
       </g>
@@ -1010,7 +1019,7 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 3.13500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="29,1" data-actor="1" transform="translate(365, 29)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="29,2" data-actor="1" transform="translate(365, 41)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 3.20500s both;"/>
       </g>
@@ -1021,7 +1030,7 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 3.83500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="28,1" data-actor="1" transform="translate(353, 29)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="29,1" data-actor="1" transform="translate(365, 29)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 5.30500s both;"/>
       </g>
@@ -1043,7 +1052,7 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 6.98500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="28,0" data-actor="1" transform="translate(353, 17)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="28,1" data-actor="1" transform="translate(353, 29)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 7.40500s both;"/>
       </g>
@@ -1054,7 +1063,7 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 8.03500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="29,0" data-actor="1" transform="translate(365, 17)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="28,0" data-actor="1" transform="translate(353, 17)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 9.50500s both;"/>
       </g>
@@ -1076,15 +1085,15 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 10.83500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="29,2" data-actor="1" transform="translate(365, 41)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="29,0" data-actor="1" transform="translate(365, 17)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 11.95500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 11.60500s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 12.27000s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 11.92000s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 12.58500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 12.23500s both;"/>
       </g>
     </g>
   <g class="watering-sparkles" data-cell="21,3" data-actor="0" transform="translate(269, 53)" pointer-events="none">
@@ -1098,7 +1107,7 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 12.93500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="29,3" data-actor="1" transform="translate(365, 53)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="30,1" data-actor="1" transform="translate(377, 29)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 14.05500s both;"/>
       </g>
@@ -1120,15 +1129,26 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 16.43500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="29,4" data-actor="1" transform="translate(365, 65)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="31,1" data-actor="1" transform="translate(389, 29)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 16.15500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 16.13400s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 16.47000s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 16.38600s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 16.78500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 16.63800s both;"/>
+      </g>
+    </g>
+  <g class="watering-sparkles" data-cell="32,1" data-actor="1" transform="translate(401, 29)" pointer-events="none">
+      <g transform="translate(-4, 3) scale(0.8)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 17.88400s both;"/>
+      </g>
+      <g transform="translate(4, 3.5) scale(0.65)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 18.13600s both;"/>
+      </g>
+      <g transform="translate(0, 4.5) scale(0.75)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 18.38800s both;"/>
       </g>
     </g>
   <g class="watering-sparkles" data-cell="25,6" data-actor="0" transform="translate(317, 89)" pointer-events="none">
@@ -1142,15 +1162,15 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 18.88500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="27,4" data-actor="1" transform="translate(341, 65)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="33,0" data-actor="1" transform="translate(413, 17)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 18.60500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 20.00500s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 18.92000s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 20.32000s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 19.23500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 20.63500s both;"/>
       </g>
     </g>
   <g class="watering-sparkles" data-cell="24,6" data-actor="0" transform="translate(305, 89)" pointer-events="none">
@@ -1164,26 +1184,15 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 20.98500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="27,5" data-actor="1" transform="translate(341, 77)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="33,2" data-actor="1" transform="translate(413, 41)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 20.68400s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 22.43400s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 20.93600s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 22.68600s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 21.18800s both;"/>
-      </g>
-    </g>
-  <g class="watering-sparkles" data-cell="27,6" data-actor="1" transform="translate(341, 89)" pointer-events="none">
-      <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 22.45500s both;"/>
-      </g>
-      <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 22.77000s both;"/>
-      </g>
-      <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 23.08500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 22.93800s both;"/>
       </g>
     </g>
   <g class="watering-sparkles" data-cell="26,6" data-actor="0" transform="translate(329, 89)" pointer-events="none">
@@ -1197,15 +1206,15 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 23.43500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="28,6" data-actor="1" transform="translate(353, 89)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="33,3" data-actor="1" transform="translate(413, 53)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 24.55500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 24.20500s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 24.87000s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 24.52000s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 25.18500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 24.83500s both;"/>
       </g>
     </g>
   <g class="watering-sparkles" data-cell="26,3" data-actor="0" transform="translate(329, 53)" pointer-events="none">
@@ -1219,15 +1228,15 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 26.23500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="29,6" data-actor="1" transform="translate(365, 89)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="33,4" data-actor="1" transform="translate(413, 65)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 26.65500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 26.30500s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 26.97000s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 26.62000s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 27.28500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 26.93500s both;"/>
       </g>
     </g>
   <g class="watering-sparkles" data-cell="26,2" data-actor="0" transform="translate(329, 41)" pointer-events="none">
@@ -1241,15 +1250,15 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 28.33500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="30,5" data-actor="1" transform="translate(377, 77)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="32,4" data-actor="1" transform="translate(401, 65)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 29.10500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 28.38400s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 29.42000s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 28.63600s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 29.73500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 28.88800s both;"/>
       </g>
     </g>
   <g class="watering-sparkles" data-cell="26,1" data-actor="0" transform="translate(329, 29)" pointer-events="none">
@@ -1263,15 +1272,15 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 30.43500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="31,5" data-actor="1" transform="translate(389, 77)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="31,3" data-actor="1" transform="translate(389, 53)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 31.20500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 30.48400s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 31.52000s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 30.73600s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 31.83500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 30.98800s both;"/>
       </g>
     </g>
   <g class="watering-sparkles" data-cell="25,1" data-actor="0" transform="translate(317, 29)" pointer-events="none">
@@ -1285,15 +1294,15 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 32.53500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="31,3" data-actor="1" transform="translate(389, 53)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="30,3" data-actor="1" transform="translate(377, 53)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 33.63400s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 32.23400s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 33.88600s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 32.48600s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 34.13800s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 32.73800s both;"/>
       </g>
     </g>
   <g class="watering-sparkles" data-cell="25,0" data-actor="0" transform="translate(317, 17)" pointer-events="none">
@@ -1307,62 +1316,73 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 34.63500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="30,3" data-actor="1" transform="translate(377, 53)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="29,3" data-actor="1" transform="translate(365, 53)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 35.38400s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 34.00500s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 35.63600s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 34.32000s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 35.88800s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 34.63500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="31,1" data-actor="1" transform="translate(389, 29)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="29,4" data-actor="1" transform="translate(365, 65)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 37.83400s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 36.10500s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 38.08600s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 36.42000s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 38.33800s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 36.73500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="30,2" data-actor="0" transform="translate(377, 41)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="27,4" data-actor="0" transform="translate(341, 65)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 38.20500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 37.85500s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 38.52000s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 38.17000s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 38.83500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 38.48500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="32,1" data-actor="1" transform="translate(401, 29)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="29,6" data-actor="1" transform="translate(365, 89)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 39.58400s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 38.55500s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 39.83600s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 38.87000s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 40.08800s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 39.18500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="33,2" data-actor="0" transform="translate(413, 41)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="27,5" data-actor="0" transform="translate(341, 77)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 40.98400s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 39.93400s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 41.23600s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 40.18600s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 41.48800s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 40.43800s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="33,0" data-actor="1" transform="translate(413, 17)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="28,6" data-actor="1" transform="translate(353, 89)" pointer-events="none">
+      <g transform="translate(-4, 3) scale(0.8)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 40.65500s both;"/>
+      </g>
+      <g transform="translate(4, 3.5) scale(0.65)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 40.97000s both;"/>
+      </g>
+      <g transform="translate(0, 4.5) scale(0.75)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 41.28500s both;"/>
+      </g>
+    </g>
+  <g class="watering-sparkles" data-cell="27,6" data-actor="0" transform="translate(341, 89)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 41.70500s both;"/>
       </g>
@@ -1373,84 +1393,73 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 42.33500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="33,3" data-actor="0" transform="translate(413, 53)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="30,5" data-actor="1" transform="translate(377, 77)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 42.75500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 43.45500s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 43.07000s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 43.77000s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 43.38500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 44.08500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="34,3" data-actor="0" transform="translate(425, 53)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="31,5" data-actor="0" transform="translate(389, 77)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 44.85500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 45.20500s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 45.17000s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 45.52000s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 45.48500s both;"/>
-      </g>
-    </g>
-  <g class="watering-sparkles" data-cell="33,4" data-actor="1" transform="translate(413, 65)" pointer-events="none">
-      <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 44.85500s both;"/>
-      </g>
-      <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 45.17000s both;"/>
-      </g>
-      <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 45.48500s both;"/>
-      </g>
-    </g>
-  <g class="watering-sparkles" data-cell="32,4" data-actor="1" transform="translate(401, 65)" pointer-events="none">
-      <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 46.93400s both;"/>
-      </g>
-      <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 47.18600s both;"/>
-      </g>
-      <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 47.43800s both;"/>
-      </g>
-    </g>
-  <g class="watering-sparkles" data-cell="35,4" data-actor="0" transform="translate(437, 65)" pointer-events="none">
-      <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 47.28400s both;"/>
-      </g>
-      <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 47.53600s both;"/>
-      </g>
-      <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 47.78800s both;"/>
-      </g>
-    </g>
-  <g class="watering-sparkles" data-cell="36,4" data-actor="0" transform="translate(449, 65)" pointer-events="none">
-      <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 49.03400s both;"/>
-      </g>
-      <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 49.28600s both;"/>
-      </g>
-      <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 49.53800s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 45.83500s both;"/>
       </g>
     </g>
   <g class="watering-sparkles" data-cell="32,6" data-actor="1" transform="translate(401, 89)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 49.03400s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 46.23400s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 49.28600s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 46.48600s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 49.53800s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 46.73800s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="36,3" data-actor="0" transform="translate(449, 53)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="33,5" data-actor="0" transform="translate(413, 77)" pointer-events="none">
+      <g transform="translate(-4, 3) scale(0.8)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 47.63400s both;"/>
+      </g>
+      <g transform="translate(4, 3.5) scale(0.65)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 47.88600s both;"/>
+      </g>
+      <g transform="translate(0, 4.5) scale(0.75)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 48.13800s both;"/>
+      </g>
+    </g>
+  <g class="watering-sparkles" data-cell="35,6" data-actor="1" transform="translate(437, 89)" pointer-events="none">
+      <g transform="translate(-4, 3) scale(0.8)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 48.68400s both;"/>
+      </g>
+      <g transform="translate(4, 3.5) scale(0.65)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 48.93600s both;"/>
+      </g>
+      <g transform="translate(0, 4.5) scale(0.75)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 49.18800s both;"/>
+      </g>
+    </g>
+  <g class="watering-sparkles" data-cell="34,3" data-actor="0" transform="translate(425, 53)" pointer-events="none">
+      <g transform="translate(-4, 3) scale(0.8)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 50.10500s both;"/>
+      </g>
+      <g transform="translate(4, 3.5) scale(0.65)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 50.42000s both;"/>
+      </g>
+      <g transform="translate(0, 4.5) scale(0.75)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 50.73500s both;"/>
+      </g>
+    </g>
+  <g class="watering-sparkles" data-cell="35,4" data-actor="1" transform="translate(437, 65)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 50.78400s both;"/>
       </g>
@@ -1461,40 +1470,40 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 51.28800s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="33,5" data-actor="1" transform="translate(413, 77)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="36,3" data-actor="0" transform="translate(449, 53)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 51.13400s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 52.53400s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 51.38600s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 52.78600s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 51.63800s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 53.03800s both;"/>
+      </g>
+    </g>
+  <g class="watering-sparkles" data-cell="36,4" data-actor="1" transform="translate(449, 65)" pointer-events="none">
+      <g transform="translate(-4, 3) scale(0.8)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 52.53400s both;"/>
+      </g>
+      <g transform="translate(4, 3.5) scale(0.65)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 52.78600s both;"/>
+      </g>
+      <g transform="translate(0, 4.5) scale(0.75)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 53.03800s both;"/>
       </g>
     </g>
   <g class="watering-sparkles" data-cell="38,4" data-actor="0" transform="translate(473, 65)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 53.23400s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 54.98400s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 53.48600s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 55.23600s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 53.73800s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 55.48800s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="35,6" data-actor="1" transform="translate(437, 89)" pointer-events="none">
-      <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 53.58400s both;"/>
-      </g>
-      <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 53.83600s both;"/>
-      </g>
-      <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 54.08800s both;"/>
-      </g>
-    </g>
-  <g class="watering-sparkles" data-cell="39,2" data-actor="0" transform="translate(485, 41)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="39,2" data-actor="1" transform="translate(485, 41)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 55.68400s both;"/>
       </g>
@@ -1505,7 +1514,18 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 56.18800s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="40,0" data-actor="0" transform="translate(497, 17)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="42,4" data-actor="0" transform="translate(521, 65)" pointer-events="none">
+      <g transform="translate(-4, 3) scale(0.8)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 57.80500s both;"/>
+      </g>
+      <g transform="translate(4, 3.5) scale(0.65)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 58.12000s both;"/>
+      </g>
+      <g transform="translate(0, 4.5) scale(0.75)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 58.43500s both;"/>
+      </g>
+    </g>
+  <g class="watering-sparkles" data-cell="40,0" data-actor="1" transform="translate(497, 17)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 58.15500s both;"/>
       </g>
@@ -1516,29 +1536,18 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 58.78500s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="42,4" data-actor="1" transform="translate(521, 65)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="48,3" data-actor="0" transform="translate(593, 53)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 58.15500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 61.98400s both;"/>
       </g>
       <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 58.47000s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 62.23600s both;"/>
       </g>
       <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 58.78500s both;"/>
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 62.48800s both;"/>
       </g>
     </g>
-  <g class="watering-sparkles" data-cell="50,5" data-actor="1" transform="translate(617, 77)" pointer-events="none">
-      <g transform="translate(-4, 3) scale(0.8)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 63.03400s both;"/>
-      </g>
-      <g transform="translate(4, 3.5) scale(0.65)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 63.28600s both;"/>
-      </g>
-      <g transform="translate(0, 4.5) scale(0.75)">
-        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 63.53800s both;"/>
-      </g>
-    </g>
-  <g class="watering-sparkles" data-cell="50,2" data-actor="0" transform="translate(617, 41)" pointer-events="none">
+  <g class="watering-sparkles" data-cell="50,2" data-actor="1" transform="translate(617, 41)" pointer-events="none">
       <g transform="translate(-4, 3) scale(0.8)">
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 64.10500s both;"/>
       </g>
@@ -1549,9 +1558,31 @@
         <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 64.73500s both;"/>
       </g>
     </g>
+  <g class="watering-sparkles" data-cell="50,5" data-actor="0" transform="translate(617, 77)" pointer-events="none">
+      <g transform="translate(-4, 3) scale(0.8)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 64.78400s both;"/>
+      </g>
+      <g transform="translate(4, 3.5) scale(0.65)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 65.03600s both;"/>
+      </g>
+      <g transform="translate(0, 4.5) scale(0.75)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.70000s ease-out 65.28800s both;"/>
+      </g>
+    </g>
+  <g class="watering-sparkles" data-cell="52,2" data-actor="1" transform="translate(641, 41)" pointer-events="none">
+      <g transform="translate(-4, 3) scale(0.8)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 66.55500s both;"/>
+      </g>
+      <g transform="translate(4, 3.5) scale(0.65)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#f9a8d4" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 66.87000s both;"/>
+      </g>
+      <g transform="translate(0, 4.5) scale(0.75)">
+        <path class="watering-sparkle" d="M-0.35-1H0.35V-0.35H1V0.35H0.35V1H-0.35V0.35H-1V-0.35H-0.35Z" fill="#fff3b0" opacity="0" style="animation: watering-sparkle 0.87500s ease-out 67.18500s both;"/>
+      </g>
+    </g>
   <g id="actor-layer">
-    <g style="--wing-phase: 0.000s; animation: actor-move-0 65.45s linear 0.30s both, actor-fade-0 72.83s linear 0s both;">
-      <g class="actor-facing" style="transform-origin: 0px 0px; animation: actor-facing-0 65.45s step-end 0.30s both;">
+    <g style="--wing-phase: 0.000s; animation: actor-move-0 65.80s linear 0.30s both, actor-fade-0 75.36s linear 0s both;">
+      <g class="actor-facing" style="transform-origin: 0px 0px; animation: actor-facing-0 65.80s step-end 0.30s both;">
         <g transform="translate(-5, -5) scale(1.000)">
           <svg viewBox="0 0 10 10" width="10" height="10" overflow="visible">
             <!-- Pixel-art bee (10x10 grid, 1px = 1 dot) -->
@@ -1578,8 +1609,8 @@
         </g>
       </g>
     </g>
-  <g style="--wing-phase: -0.047s; animation: actor-move-1 63.35s linear 1.00s both, actor-fade-1 72.83s linear 0s both;">
-      <g class="actor-facing" style="transform-origin: 0px 0px; animation: actor-facing-1 63.35s step-end 1.00s both;">
+  <g style="--wing-phase: -0.047s; animation: actor-move-1 67.20s linear 1.00s both, actor-fade-1 75.36s linear 0s both;">
+      <g class="actor-facing" style="transform-origin: 0px 0px; animation: actor-facing-1 67.20s step-end 1.00s both;">
         <g transform="translate(-5, -5) scale(1.000)">
           <svg viewBox="0 0 10 10" width="10" height="10" overflow="visible">
             <!-- Pixel-art bee (10x10 grid, 1px = 1 dot) -->
